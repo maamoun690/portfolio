@@ -1,14 +1,14 @@
-Personal Portfolio 🚀
+# Personal Portfolio 🚀
 
 Welcome to my personal portfolio repository!
 
 This project showcases my journey as a Web Developer, highlighting my technical skills, featured projects, and experience.
 
-🌐 Live Demo
+# 🌐 Live Demo
 
 https://maamoun690.github.io/portfolio/
 
-📌 Features
+# 📌 Features
 
 - Responsive and modern design
 - Projects showcase
@@ -16,7 +16,7 @@ https://maamoun690.github.io/portfolio/
 - Skills and technologies
 - Contact information
 
-👨‍💻 Author
+# 👨‍💻 Author
 
 Maamoun Mares
 
