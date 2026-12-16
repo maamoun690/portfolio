@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<title>Portfolio</title>
+</head>
+<body data-title="Work">
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" id="brand" href="index.html">Maamoun Mares</a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Work</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div class="wrap hero-grid" id="heroGrid">
+    <div>
+      <h1 id="heroName"></h1>
+      <p class="meta" id="heroMeta" hidden></p>
+      <p class="lead" id="heroBio"></p>
+      <p class="actions">
+        <a class="btn" href="contact.html">Contact me</a>
+        <a class="btn ghost" href="#projects">See my projects</a>
+      </p>
+    </div>
+    <img class="portrait" id="heroPhoto" alt="" hidden>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>What I work with</h2>
+    <div class="skills" id="skills"></div>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div id="projectList"></div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span id="footText"></span>
+    <span><a id="footGithub" href="#">GitHub</a></span>
+    <span><a id="footlinkedin" href="#">Linkedin</a></span>
+  </div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

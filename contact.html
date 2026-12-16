@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<title>Contact</title>
+</head>
+<body data-title="Contact">
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" id="brand" href="index.html">Maamoun Mares</a>
+    <nav aria-label="Main">
+      <a href="index.html">Work</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page narrow">
+  <div class="wrap">
+    <h1>Contact</h1>
+    <p class="lead dark" id="contactEmail">Ask about a project or an internship.</p>
+    <p class="notice" id="notice" role="status" hidden>Your email app should open with the message ready to send. If nothing opens, write to me directly by email.</p>
+    <form class="form" id="contactForm">
+      <label>Name <input name="name" required autocomplete="name"></label>
+      <label>Email <input type="email" name="email" required autocomplete="email"></label>
+      <label>Message <textarea name="body" rows="6" required minlength="10"></textarea></label>
+      <button class="btn dark" type="submit">Send message</button>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span id="footText"></span>
+    <span><a id="footGithub" href="#">GitHub</a></span>
+    <span><a id="footlinkedin" href="#">Linkedin</a></span>
+  </div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
