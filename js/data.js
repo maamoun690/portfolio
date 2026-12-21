@@ -5,7 +5,7 @@ window.PORTFOLIO = {
   bio: "Computer Science student at ISIMA Mahdia, passionate about web development, software engineering and technology. I develop modern web applications, while exploring automation and software development.",
   email: "maamoun9mares9@gmail.com",
   github: "https://github.com/maamoun690",
-  linkedin: "www.linkedin.com/in/maamoun-mares",
+  linkedin: "https://www.linkedin.com/in/maamoun-mares?utm_source=share_via&utm_content=profile&utm_medium=member_android",
 
   // Put your photo in the images folder, then write its name here, for example "images/me.jpg".
   // Leave it empty ("") to hide the photo.
@@ -23,6 +23,6 @@ window.PORTFOLIO = {
     { title: "Tunisia Discover", summary: "A multi-page tourism site: home, destinations, food and a contact page.", stack: "HTML, CSS, JavaScript", url: "", repo: "https://github.com/maamoun690/Guide-touristique" },
     { title: "Location Voiture", summary: "A car rental web app built with Laravel and a MySQL database.", stack: "Laravel, PHP, MySQL", url: "https://location-voiture.ethiodeploy.app/", repo: "https://github.com/maamoun690/location-voiture" },
     { title: "Delivery app", summary: "A delivery app built with Flutter and a MySQL database.", stack: "Flutter, PHP, MySQL", url: "https://maamoun690.github.io/delivery-app/", repo: "https://github.com/maamoun690/delivery-app" },
-    { title: "SABILI", summary: "Responsive partner Quran challenge web app.", stack: "HTML, CSS, JavaScript, Firebase", url: "https://github.io.com/maamoun690/SABILI/", repo: "https://maamoun690.github/SABILI" }
+    { title: "SABILI", summary: "Responsive partner Quran challenge web app.", stack: "HTML, CSS, JavaScript, Firebase", url: "https://maamoun690.github.io/SABILI/", repo: "https://github.com/maamoun690/SABILI" }
   ]
 };
