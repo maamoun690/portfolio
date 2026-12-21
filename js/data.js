@@ -5,7 +5,7 @@ window.PORTFOLIO = {
   bio: "Computer Science student at ISIMA Mahdia, passionate about web development, software engineering and technology. I develop modern web applications, while exploring automation and software development.",
   email: "maamoun9mares9@gmail.com",
   github: "https://github.com/maamoun690",
-  linkedin: "www.linkedin.com/in/maamoun-mares-3a31a3323",
+  linkedin: "www.linkedin.com/in/maamoun-mares",
 
   // Put your photo in the images folder, then write its name here, for example "images/me.jpg".
   // Leave it empty ("") to hide the photo.
