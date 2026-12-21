@@ -23,6 +23,6 @@ window.PORTFOLIO = {
     { title: "Tunisia Discover", summary: "A multi-page tourism site: home, destinations, food and a contact page.", stack: "HTML, CSS, JavaScript", url: "", repo: "https://github.com/maamoun690/Guide-touristique" },
     { title: "Location Voiture", summary: "A car rental web app built with Laravel and a MySQL database.", stack: "Laravel, PHP, MySQL", url: "https://location-voiture.ethiodeploy.app/", repo: "https://github.com/maamoun690/location-voiture" },
     { title: "Delivery app", summary: "A delivery app built with Flutter and a MySQL database.", stack: "Flutter, PHP, MySQL", url: "https://maamoun690.github.io/delivery-app/", repo: "https://github.com/maamoun690/delivery-app" },
-    { title: "SABILI", summary: "Responsive partner Quran challenge web app.", stack: "HTML, CSS, JavaScript, Firebase", url: "https://github.com/maamoun690/SABILI", repo: "https://maamoun690.github.io/SABILI/" }
+    { title: "SABILI", summary: "Responsive partner Quran challenge web app.", stack: "HTML, CSS, JavaScript, Firebase", url: "https://github.io.com/maamoun690/SABILI/", repo: "https://maamoun690.github/SABILI" }
   ]
 };
