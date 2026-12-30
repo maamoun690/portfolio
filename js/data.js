@@ -2,7 +2,7 @@
 window.PORTFOLIO = {
   name: "Maamoun Mares",
   role: "Computer Science Student | Aspiring Software Engineer",
-  bio: "Computer Science student at ISIMA Mahdia. I build web and mobile apps that solve problems I see around me, from reading the Quran together to finding course documents and detecting water leaks.",
+  bio: "Computer Science student at ISIMA Mahdia, interested in software engineering and full-stack development. I build web and mobile applications, from the interface to the database and deployment.",
   email: "maamoun9mares9@gmail.com",
   github: "https://github.com/maamoun690",
   linkedin: "https://www.linkedin.com/in/maamoun-mares/",
@@ -20,7 +20,7 @@ window.PORTFOLIO = {
 
   // url and repo are optional: leave them as "" if you have no link.
   projects: [
-    { title: "SABILI", summary: "Complete the Quran together: a khatma planner, groups of 2 to 30 people with live progress, and a reader with translations.", stack: "JavaScript, Firebase", url: "https://maamoun690.github.io/SABILI/", repo: "https://github.com/maamoun690/SABILI" },
+    { title: "SABILI", summary: "Group reading app: shared reading plans, groups of 2 to 30 people with live progress, and a multilingual reader.", stack: "JavaScript, Firebase", url: "https://maamoun690.github.io/SABILI/", repo: "https://github.com/maamoun690/SABILI" },
     { title: "Daftari", summary: "Course documents for students in clean folders. Every proposed document is reviewed before it is published.", stack: "React, TypeScript, Supabase", url: "", repo: "https://github.com/maamoun690/daftari" },
     { title: "Delivery app", summary: "A mobile delivery app with a store map and checkout, plus an admin panel for stores, products, orders and couriers.", stack: "Flutter, Laravel, MySQL", url: "https://maamoun690.github.io/delivery-app/", repo: "https://github.com/maamoun690/delivery-app" },
     { title: "Goutte", summary: "Detects household water leaks from overnight meter readings, with an AI assistant. Includes automated tests, CI/CD, monitoring and Kubernetes files.", stack: "Flask, Docker, Kubernetes, Prometheus", url: "", repo: "https://github.com/maamoun690/devops-pro" },
